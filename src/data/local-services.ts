@@ -49,7 +49,7 @@ export const localServicePages: LocalServicePage[] = [
     kind: "ecommerce",
     navLabel: "E-Commerce Website Development",
     globalServiceSlug: "ecommerce-website-development",
-    seoTitle: "E-Commerce Website Development in Lucknow | Online Store Developer",
+    seoTitle: "E-Commerce Website Developer in Lucknow | Stores from ₹60,000",
     metaDescription:
       "E-commerce website development in Lucknow for Chikankari, fashion, food and retail brands. Fast mobile stores with UPI/Razorpay checkout, GST-ready orders and Google-friendly product pages.",
     h1: "E-Commerce Website Development in Lucknow",
@@ -386,7 +386,7 @@ export const localServicePages: LocalServicePage[] = [
     kind: "ecommerce",
     navLabel: "E-Commerce Website Development",
     globalServiceSlug: "ecommerce-website-development",
-    seoTitle: "E-Commerce Website Developer in Gorakhpur | Online Store Development",
+    seoTitle: "E-Commerce Website Developer in Gorakhpur | Stores from ₹60,000",
     metaDescription:
       "Gorakhpur e-commerce website developer for retailers, wholesalers and terracotta & handloom sellers. Fast mobile stores with UPI checkout, local delivery and pan-India shipping.",
     h1: "E-Commerce Website Developer in Gorakhpur",
@@ -719,7 +719,7 @@ export const localServicePages: LocalServicePage[] = [
     kind: "ecommerce",
     navLabel: "E-Commerce Website Development",
     globalServiceSlug: "ecommerce-website-development",
-    seoTitle: "E-Commerce Website Developer in Kanpur | E-Commerce Design & Development",
+    seoTitle: "E-Commerce Website Developer in Kanpur | Stores from ₹60,000",
     metaDescription:
       "Kanpur e-commerce website developer for leather, footwear, apparel and D2C brands. E-commerce design and development with UPI checkout, B2B bulk ordering and export-ready catalogues.",
     h1: "E-Commerce Website Developer in Kanpur",
@@ -1049,7 +1049,7 @@ export const localServicePages: LocalServicePage[] = [
     kind: "ecommerce",
     navLabel: "E-Commerce Website Development",
     globalServiceSlug: "ecommerce-website-development",
-    seoTitle: "E-Commerce Website Development Company in Faridabad | Online Stores",
+    seoTitle: "E-Commerce Website Developer in Faridabad | Stores from ₹60,000",
     metaDescription:
       "E-commerce website development in Faridabad for NCR D2C brands, wholesalers and industrial suppliers. Fast stores with UPI checkout, B2B ordering and NCR delivery — built by an independent developer.",
     h1: "E-Commerce Website Development in Faridabad",

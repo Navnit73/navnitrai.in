@@ -62,9 +62,9 @@ export const locationsData: CityLocation[] = [
     stateRegion: "Uttar Pradesh",
     hindiName: "लखनऊ",
     nearbyAreas: ["Barabanki", "Unnao", "Sitapur", "Hardoi", "Raebareli", "Ayodhya", "Sultanpur", "Lakhimpur Kheri"],
-    seoTitle: "Website Developer in Lucknow | Freelance Web Development — Navnit Rai",
+    seoTitle: "Website Developer in Lucknow | From ₹25,000, Fixed Quote",
     metaDescription:
-      "Hire an independent freelance website developer in Lucknow for business websites, e-commerce stores, Next.js/React web apps, redesigns, maintenance, and local SEO.",
+      "Lucknow website developer: business sites ₹25k–₹60k, online stores from ₹60k. Fixed written quote, code & domain in your name. Get a free quote on WhatsApp.",
     h1: "Freelance Website Developer in Lucknow",
     primaryKeyword: "website developer in lucknow",
     secondaryKeywords: [
@@ -274,9 +274,9 @@ export const locationsData: CityLocation[] = [
     stateRegion: "Eastern Uttar Pradesh (Purvanchal)",
     hindiName: "गोरखपुर",
     nearbyAreas: ["Deoria", "Kushinagar", "Basti", "Maharajganj", "Sant Kabir Nagar", "Siddharthnagar", "Azamgarh", "Ballia", "Mau"],
-    seoTitle: "Website Developer in Gorakhpur | Freelance Web Development — Navnit Rai",
+    seoTitle: "Website Developer in Gorakhpur | From ₹25,000, Fixed Quote",
     metaDescription:
-      "Hire a freelance website developer in Gorakhpur for clinics, coaching institutes, e-commerce, React/Next.js web apps, hosting, maintenance, and local SEO.",
+      "Gorakhpur website developer for clinics, coaching & shops. Fast, Google-ready sites from ₹25,000 with no yearly package fees. Free quote on WhatsApp (Hindi OK).",
     h1: "Freelance Website Developer in Gorakhpur",
     primaryKeyword: "website developer in gorakhpur",
     secondaryKeywords: [
@@ -485,9 +485,9 @@ export const locationsData: CityLocation[] = [
     stateRegion: "Uttar Pradesh",
     hindiName: "कानपुर",
     nearbyAreas: ["Kanpur Dehat", "Unnao", "Kannauj", "Etawah", "Fatehpur", "Auraiya", "Farrukhabad", "Jhansi"],
-    seoTitle: "Website Developer in Kanpur | Freelance Web Development — Navnit Rai",
+    seoTitle: "Website Developer in Kanpur | From ₹25,000, Fixed Quote",
     metaDescription:
-      "Hire a freelance website developer in Kanpur for manufacturing B2B export catalogs, e-commerce design, custom portals, website redesigns, and maintenance.",
+      "Kanpur website developer for manufacturers, exporters & local businesses. Company sites from ₹25,000, B2B catalogues from ₹60,000. Free quote on WhatsApp.",
     h1: "Freelance Website Developer in Kanpur",
     primaryKeyword: "website developer in kanpur",
     secondaryKeywords: [
@@ -678,9 +678,9 @@ export const locationsData: CityLocation[] = [
     stateRegion: "Delhi NCR / Haryana",
     hindiName: "फरीदाबाद",
     nearbyAreas: ["Ballabgarh", "Palwal", "Gurugram", "South Delhi", "Noida", "Greater Noida"],
-    seoTitle: "Website Developer in Faridabad | Freelance Web Development — Navnit Rai",
+    seoTitle: "Website Developer in Faridabad | From ₹25,000, Fixed Quote",
     metaDescription:
-      "Hire an independent freelance website developer in Faridabad for B2B industrial sites, corporate websites, e-commerce stores, redesigns, and maintenance.",
+      "Faridabad & NCR website developer for industrial, corporate & e-commerce sites. From ₹25,000, fixed written quote, no agency markup. Free quote on WhatsApp.",
     h1: "Freelance Website Developer in Faridabad",
     primaryKeyword: "website developer in faridabad",
     secondaryKeywords: [
@@ -860,9 +860,9 @@ export const locationsData: CityLocation[] = [
     stateRegion: "Uttar Pradesh",
     hindiName: "वाराणसी",
     nearbyAreas: ["Chandauli", "Mirzapur", "Jaunpur", "Ghazipur", "Bhadohi", "Azamgarh", "Sonbhadra"],
-    seoTitle: "Website Developer in Varanasi | Freelance Web Design — Navnit Rai",
+    seoTitle: "Website Developer in Varanasi | From ₹25,000, Fixed Quote",
     metaDescription:
-      "Freelance website developer in Varanasi for hotels, guest houses, Banarasi saree sellers, clinics and coaching institutes. Fast websites, online stores and booking systems from ₹25,000.",
+      "Varanasi website developer for hotels, guest houses, saree sellers & clinics. Fast sites, stores & booking systems from ₹25,000. Free quote on WhatsApp.",
     h1: "Freelance Website Developer in Varanasi",
     primaryKeyword: "website developer in varanasi",
     secondaryKeywords: [
@@ -1055,9 +1055,9 @@ export const locationsData: CityLocation[] = [
     stateRegion: "Uttar Pradesh",
     hindiName: "प्रयागराज",
     nearbyAreas: ["Kaushambi", "Pratapgarh", "Fatehpur", "Bhadohi", "Mirzapur", "Chitrakoot", "Jaunpur"],
-    seoTitle: "Website Developer in Prayagraj (Allahabad) | Freelance — Navnit Rai",
+    seoTitle: "Website Developer in Prayagraj (Allahabad) | From ₹25,000",
     metaDescription:
-      "Freelance website developer in Prayagraj (Allahabad) for coaching institutes, advocates, hospitals, hotels and local businesses. Fast, SEO-ready websites and portals from ₹25,000.",
+      "Prayagraj (Allahabad) website developer for coaching institutes, advocates, hospitals & shops. Fast, SEO-ready sites from ₹25,000. Free quote on WhatsApp.",
     h1: "Freelance Website Developer in Prayagraj (Allahabad)",
     primaryKeyword: "website developer in prayagraj",
     secondaryKeywords: [

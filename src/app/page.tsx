@@ -27,9 +27,9 @@ import {
 } from "@/components/cta/TrackedLink";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Navnit Rai | Freelance Web Developer in India (Next.js & Full-Stack)",
+  title: "Freelance Web Developer in India | Websites from ₹25,000",
   description:
-    "Hire Navnit Rai — independent freelance web developer in India building fast, SEO-ready Next.js business websites, e-commerce stores, and custom web apps across Lucknow, Gorakhpur, Kanpur, Faridabad & pan-India.",
+    "Navnit Rai, independent web developer for Lucknow, Kanpur, Gorakhpur, Varanasi, Prayagraj & Faridabad. Sites from ₹25,000, fixed quote, you own the code.",
   path: "/",
   keywords: [
     "freelance web developer india",
